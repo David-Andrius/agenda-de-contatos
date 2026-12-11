@@ -27,7 +27,7 @@ agenda-de-contatos/
    - [Python 3](https://www.python.org/) (adicionado ao PATH do sistema)
 2. **Clone o repositório** e entre na pasta do projeto:
    ```bash
-   git clone [https://github.com/SEU-USUARIO/agenda-de-contatos.git](https://github.com/SEU-USUARIO/agenda-de-contatos.git)
+   git clone [https://github.com/David-Andrius/agenda-de-contatos.git](https://github.com/David-Andrius/agenda-de-contatos.git)
    cd agenda-de-contatos
    ```
 3. **Inicie a aplicação** pelo terminal (CMD, PowerShell ou terminal integrado do VS Code):
