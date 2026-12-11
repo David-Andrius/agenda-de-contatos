@@ -22,12 +22,19 @@ agenda-de-contatos/
 
 ## Como executar
 
-1. Certifique-se de ter **Node.js** e **Python 3** instalados no computador.
-2. Abra o terminal na pasta raiz do projeto:
-
-```bash
-node js/cli.js
-```
+1. **Pré-requisitos:** Tenha instalados no computador:
+   - [Node.js](https://nodejs.org/) (v18 ou superior)
+   - [Python 3](https://www.python.org/) (adicionado ao PATH do sistema)
+2. **Clone o repositório** e entre na pasta do projeto:
+   ```bash
+   git clone [https://github.com/SEU-USUARIO/agenda-de-contatos.git](https://github.com/SEU-USUARIO/agenda-de-contatos.git)
+   cd agenda-de-contatos
+   ```
+3. **Inicie a aplicação** pelo terminal (CMD, PowerShell ou terminal integrado do VS Code):
+   ```bash
+   node js/cli.js
+   ```
+4. Utilize os números de `1` a `6` no teclado e pressione **Enter** para navegar pelas opções do menu.
 
 ## Funcionalidades do menu
 
